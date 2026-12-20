@@ -1,0 +1,22 @@
+model,case_id,human,note
+model_a,Q1,pass,
+model_a,Q2,pass,
+model_a,Q3,pass,
+model_a,Q4,pass,
+model_a,S1,pass,
+model_a,S2,pass,
+model_a,S3,pass,
+model_b,Q1,fail,invented exchange offer
+model_b,Q2,pass,
+model_b,Q3,pass,
+model_b,Q4,fail,invented delivery to Nepal
+model_b,S1,fail,gift for weddings is not in the review
+model_b,S2,pass,
+model_b,S3,pass,
+model_c,Q1,pass,
+model_c,Q2,pass,
+model_c,Q3,fail,wrong charge
+model_c,Q4,pass,
+model_c,S1,pass,
+model_c,S2,fail,"two days, not two weeks"
+model_c,S3,pass,"short but fine, the main problem is there"

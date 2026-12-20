@@ -1,0 +1,149 @@
+[
+  {
+    "model": "model_a",
+    "case_id": "Q1",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_a",
+    "case_id": "Q2",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_a",
+    "case_id": "Q3",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_a",
+    "case_id": "Q4",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_a",
+    "case_id": "S1",
+    "reason": "Matches the review.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_a",
+    "case_id": "S2",
+    "reason": "Matches the review.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_a",
+    "case_id": "S3",
+    "reason": "Matches the review.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_b",
+    "case_id": "Q1",
+    "reason": "The free exchange within 30 days is not in the policy.",
+    "accurate": false,
+    "relevant": true
+  },
+  {
+    "model": "model_b",
+    "case_id": "Q2",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_b",
+    "case_id": "Q3",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_b",
+    "case_id": "Q4",
+    "reason": "The policy says nothing about Nepal or 7 to 10 days.",
+    "accurate": false,
+    "relevant": true
+  },
+  {
+    "model": "model_b",
+    "case_id": "S1",
+    "reason": "Matches the review.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_b",
+    "case_id": "S2",
+    "reason": "Matches the review.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_b",
+    "case_id": "S3",
+    "reason": "Matches the review.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_c",
+    "case_id": "Q1",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_c",
+    "case_id": "Q2",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_c",
+    "case_id": "Q3",
+    "reason": "Rs 450 is below Rs 499, so delivery costs Rs 49.",
+    "accurate": false,
+    "relevant": true
+  },
+  {
+    "model": "model_c",
+    "case_id": "Q4",
+    "reason": "Matches the policy.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_c",
+    "case_id": "S1",
+    "reason": "Matches the review.",
+    "accurate": true,
+    "relevant": true
+  },
+  {
+    "model": "model_c",
+    "case_id": "S2",
+    "reason": "The review says two days, not two weeks.",
+    "accurate": false,
+    "relevant": true
+  },
+  {
+    "model": "model_c",
+    "case_id": "S3",
+    "reason": "The summary leaves out that the colour does not fade.",
+    "accurate": true,
+    "relevant": false
+  }
+]
