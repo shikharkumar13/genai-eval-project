@@ -1,6 +1,7 @@
 """Step 2: simple rules written in code. No AI is needed here."""
 import json
 import re
+import numpy as np
 
 from rouge_score import rouge_scorer
 
